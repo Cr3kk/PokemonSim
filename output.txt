@@ -1,0 +1,400 @@
+Pikachu vs Pikachu
+(atk only no pot) vs (50/50 1 pot): [0, 200]
+(50/50 1 pot) vs (atk only no pot): [200, 0]
+
+Pikachu vs voltorb
+(atk only no pot) vs (50/50 1 pot): [0, 0]
+(50/50 1 pot) vs (atk only no pot): [200, 0]
+
+Pikachu vs Charmander
+(atk only no pot) vs (50/50 1 pot): [0, 195]
+(50/50 1 pot) vs (atk only no pot): [200, 0]
+
+Pikachu vs Magmar
+(atk only no pot) vs (50/50 1 pot): [0, 200]
+(50/50 1 pot) vs (atk only no pot): [0, 200]
+
+Pikachu vs Bulbasaur
+(atk only no pot) vs (50/50 1 pot): [0, 4]
+(50/50 1 pot) vs (atk only no pot): [200, 0]
+
+Pikachu vs Oddish
+(atk only no pot) vs (50/50 1 pot): [0, 72]
+(50/50 1 pot) vs (atk only no pot): [200, 0]
+
+Pikachu vs Geodude
+(atk only no pot) vs (50/50 1 pot): [0, 200]
+(50/50 1 pot) vs (atk only no pot): [0, 200]
+
+Pikachu vs Onix
+(atk only no pot) vs (50/50 1 pot): [0, 200]
+(50/50 1 pot) vs (atk only no pot): [0, 200]
+
+Pikachu vs Krabby
+(atk only no pot) vs (50/50 1 pot): [200, 0]
+(50/50 1 pot) vs (atk only no pot): [200, 0]
+
+Pikachu vs Squirtle
+(atk only no pot) vs (50/50 1 pot): [200, 0]
+(50/50 1 pot) vs (atk only no pot): [200, 0]
+
+voltorb vs Pikachu
+(atk only no pot) vs (50/50 1 pot): [0, 200]
+(50/50 1 pot) vs (atk only no pot): [18, 182]
+
+voltorb vs voltorb
+(atk only no pot) vs (50/50 1 pot): [0, 0]
+(50/50 1 pot) vs (atk only no pot): [62, 0]
+
+voltorb vs Charmander
+(atk only no pot) vs (50/50 1 pot): [0, 176]
+(50/50 1 pot) vs (atk only no pot): [15, 185]
+
+voltorb vs Magmar
+(atk only no pot) vs (50/50 1 pot): [0, 200]
+(50/50 1 pot) vs (atk only no pot): [0, 200]
+
+voltorb vs Bulbasaur
+(atk only no pot) vs (50/50 1 pot): [0, 0]
+(50/50 1 pot) vs (atk only no pot): [2, 0]
+
+voltorb vs Oddish
+(atk only no pot) vs (50/50 1 pot): [0, 0]
+(50/50 1 pot) vs (atk only no pot): [6, 25]
+
+voltorb vs Geodude
+(atk only no pot) vs (50/50 1 pot): [0, 200]
+(50/50 1 pot) vs (atk only no pot): [0, 200]
+
+voltorb vs Onix
+(atk only no pot) vs (50/50 1 pot): [0, 200]
+(50/50 1 pot) vs (atk only no pot): [0, 200]
+
+voltorb vs Krabby
+(atk only no pot) vs (50/50 1 pot): [139, 61]
+(50/50 1 pot) vs (atk only no pot): [200, 0]
+
+voltorb vs Squirtle
+(atk only no pot) vs (50/50 1 pot): [2, 13]
+(50/50 1 pot) vs (atk only no pot): [200, 0]
+
+Charmander vs Pikachu
+(atk only no pot) vs (50/50 1 pot): [0, 199]
+(50/50 1 pot) vs (atk only no pot): [200, 0]
+
+Charmander vs voltorb
+(atk only no pot) vs (50/50 1 pot): [0, 0]
+(50/50 1 pot) vs (atk only no pot): [200, 0]
+
+Charmander vs Charmander
+(atk only no pot) vs (50/50 1 pot): [0, 136]
+(50/50 1 pot) vs (atk only no pot): [200, 0]
+
+Charmander vs Magmar
+(atk only no pot) vs (50/50 1 pot): [0, 200]
+(50/50 1 pot) vs (atk only no pot): [0, 200]
+
+Charmander vs Bulbasaur
+(atk only no pot) vs (50/50 1 pot): [200, 0]
+(50/50 1 pot) vs (atk only no pot): [200, 0]
+
+Charmander vs Oddish
+(atk only no pot) vs (50/50 1 pot): [200, 0]
+(50/50 1 pot) vs (atk only no pot): [200, 0]
+
+Charmander vs Geodude
+(atk only no pot) vs (50/50 1 pot): [0, 200]
+(50/50 1 pot) vs (atk only no pot): [129, 71]
+
+Charmander vs Onix
+(atk only no pot) vs (50/50 1 pot): [0, 39]
+(50/50 1 pot) vs (atk only no pot): [196, 1]
+
+Charmander vs Krabby
+(atk only no pot) vs (50/50 1 pot): [0, 200]
+(50/50 1 pot) vs (atk only no pot): [0, 200]
+
+Charmander vs Squirtle
+(atk only no pot) vs (50/50 1 pot): [0, 200]
+(50/50 1 pot) vs (atk only no pot): [0, 200]
+
+Magmar vs Pikachu
+(atk only no pot) vs (50/50 1 pot): [0, 0]
+(50/50 1 pot) vs (atk only no pot): [200, 0]
+
+Magmar vs voltorb
+(atk only no pot) vs (50/50 1 pot): [0, 0]
+(50/50 1 pot) vs (atk only no pot): [200, 0]
+
+Magmar vs Charmander
+(atk only no pot) vs (50/50 1 pot): [0, 0]
+(50/50 1 pot) vs (atk only no pot): [200, 0]
+
+Magmar vs Magmar
+(atk only no pot) vs (50/50 1 pot): [0, 59]
+(50/50 1 pot) vs (atk only no pot): [200, 0]
+
+Magmar vs Bulbasaur
+(atk only no pot) vs (50/50 1 pot): [200, 0]
+(50/50 1 pot) vs (atk only no pot): [200, 0]
+
+Magmar vs Oddish
+(atk only no pot) vs (50/50 1 pot): [200, 0]
+(50/50 1 pot) vs (atk only no pot): [200, 0]
+
+Magmar vs Geodude
+(atk only no pot) vs (50/50 1 pot): [0, 0]
+(50/50 1 pot) vs (atk only no pot): [200, 0]
+
+Magmar vs Onix
+(atk only no pot) vs (50/50 1 pot): [0, 0]
+(50/50 1 pot) vs (atk only no pot): [200, 0]
+
+Magmar vs Krabby
+(atk only no pot) vs (50/50 1 pot): [0, 200]
+(50/50 1 pot) vs (atk only no pot): [200, 0]
+
+Magmar vs Squirtle
+(atk only no pot) vs (50/50 1 pot): [0, 200]
+(50/50 1 pot) vs (atk only no pot): [200, 0]
+
+Bulbasaur vs Pikachu
+(atk only no pot) vs (50/50 1 pot): [0, 165]
+(50/50 1 pot) vs (atk only no pot): [200, 0]
+
+Bulbasaur vs voltorb
+(atk only no pot) vs (50/50 1 pot): [0, 0]
+(50/50 1 pot) vs (atk only no pot): [200, 0]
+
+Bulbasaur vs Charmander
+(atk only no pot) vs (50/50 1 pot): [0, 200]
+(50/50 1 pot) vs (atk only no pot): [0, 200]
+
+Bulbasaur vs Magmar
+(atk only no pot) vs (50/50 1 pot): [0, 200]
+(50/50 1 pot) vs (atk only no pot): [0, 200]
+
+Bulbasaur vs Bulbasaur
+(atk only no pot) vs (50/50 1 pot): [0, 0]
+(50/50 1 pot) vs (atk only no pot): [200, 0]
+
+Bulbasaur vs Oddish
+(atk only no pot) vs (50/50 1 pot): [0, 0]
+(50/50 1 pot) vs (atk only no pot): [200, 0]
+
+Bulbasaur vs Geodude
+(atk only no pot) vs (50/50 1 pot): [0, 200]
+(50/50 1 pot) vs (atk only no pot): [0, 200]
+
+Bulbasaur vs Onix
+(atk only no pot) vs (50/50 1 pot): [0, 2]
+(50/50 1 pot) vs (atk only no pot): [0, 2]
+
+Bulbasaur vs Krabby
+(atk only no pot) vs (50/50 1 pot): [200, 0]
+(50/50 1 pot) vs (atk only no pot): [200, 0]
+
+Bulbasaur vs Squirtle
+(atk only no pot) vs (50/50 1 pot): [198, 0]
+(50/50 1 pot) vs (atk only no pot): [200, 0]
+
+Oddish vs Pikachu
+(atk only no pot) vs (50/50 1 pot): [0, 104]
+(50/50 1 pot) vs (atk only no pot): [200, 0]
+
+Oddish vs voltorb
+(atk only no pot) vs (50/50 1 pot): [0, 0]
+(50/50 1 pot) vs (atk only no pot): [200, 0]
+
+Oddish vs Charmander
+(atk only no pot) vs (50/50 1 pot): [0, 200]
+(50/50 1 pot) vs (atk only no pot): [0, 200]
+
+Oddish vs Magmar
+(atk only no pot) vs (50/50 1 pot): [0, 200]
+(50/50 1 pot) vs (atk only no pot): [0, 200]
+
+Oddish vs Bulbasaur
+(atk only no pot) vs (50/50 1 pot): [0, 0]
+(50/50 1 pot) vs (atk only no pot): [200, 0]
+
+Oddish vs Oddish
+(atk only no pot) vs (50/50 1 pot): [0, 0]
+(50/50 1 pot) vs (atk only no pot): [200, 0]
+
+Oddish vs Geodude
+(atk only no pot) vs (50/50 1 pot): [0, 200]
+(50/50 1 pot) vs (atk only no pot): [27, 173]
+
+Oddish vs Onix
+(atk only no pot) vs (50/50 1 pot): [0, 1]
+(50/50 1 pot) vs (atk only no pot): [1, 0]
+
+Oddish vs Krabby
+(atk only no pot) vs (50/50 1 pot): [200, 0]
+(50/50 1 pot) vs (atk only no pot): [200, 0]
+
+Oddish vs Squirtle
+(atk only no pot) vs (50/50 1 pot): [200, 0]
+(50/50 1 pot) vs (atk only no pot): [200, 0]
+
+Geodude vs Pikachu
+(atk only no pot) vs (50/50 1 pot): [200, 0]
+(50/50 1 pot) vs (atk only no pot): [200, 0]
+
+Geodude vs voltorb
+(atk only no pot) vs (50/50 1 pot): [200, 0]
+(50/50 1 pot) vs (atk only no pot): [200, 0]
+
+Geodude vs Charmander
+(atk only no pot) vs (50/50 1 pot): [0, 0]
+(50/50 1 pot) vs (atk only no pot): [200, 0]
+
+Geodude vs Magmar
+(atk only no pot) vs (50/50 1 pot): [0, 200]
+(50/50 1 pot) vs (atk only no pot): [190, 10]
+
+Geodude vs Bulbasaur
+(atk only no pot) vs (50/50 1 pot): [0, 0]
+(50/50 1 pot) vs (atk only no pot): [200, 0]
+
+Geodude vs Oddish
+(atk only no pot) vs (50/50 1 pot): [0, 0]
+(50/50 1 pot) vs (atk only no pot): [200, 0]
+
+Geodude vs Geodude
+(atk only no pot) vs (50/50 1 pot): [0, 181]
+(50/50 1 pot) vs (atk only no pot): [200, 0]
+
+Geodude vs Onix
+(atk only no pot) vs (50/50 1 pot): [0, 0]
+(50/50 1 pot) vs (atk only no pot): [200, 0]
+
+Geodude vs Krabby
+(atk only no pot) vs (50/50 1 pot): [0, 200]
+(50/50 1 pot) vs (atk only no pot): [0, 200]
+
+Geodude vs Squirtle
+(atk only no pot) vs (50/50 1 pot): [0, 200]
+(50/50 1 pot) vs (atk only no pot): [87, 113]
+
+Onix vs Pikachu
+(atk only no pot) vs (50/50 1 pot): [200, 0]
+(50/50 1 pot) vs (atk only no pot): [200, 0]
+
+Onix vs voltorb
+(atk only no pot) vs (50/50 1 pot): [200, 0]
+(50/50 1 pot) vs (atk only no pot): [200, 0]
+
+Onix vs Charmander
+(atk only no pot) vs (50/50 1 pot): [0, 0]
+(50/50 1 pot) vs (atk only no pot): [200, 0]
+
+Onix vs Magmar
+(atk only no pot) vs (50/50 1 pot): [0, 200]
+(50/50 1 pot) vs (atk only no pot): [0, 200]
+
+Onix vs Bulbasaur
+(atk only no pot) vs (50/50 1 pot): [0, 0]
+(50/50 1 pot) vs (atk only no pot): [200, 0]
+
+Onix vs Oddish
+(atk only no pot) vs (50/50 1 pot): [0, 0]
+(50/50 1 pot) vs (atk only no pot): [200, 0]
+
+Onix vs Geodude
+(atk only no pot) vs (50/50 1 pot): [0, 122]
+(50/50 1 pot) vs (atk only no pot): [160, 40]
+
+Onix vs Onix
+(atk only no pot) vs (50/50 1 pot): [0, 0]
+(50/50 1 pot) vs (atk only no pot): [66, 0]
+
+Onix vs Krabby
+(atk only no pot) vs (50/50 1 pot): [0, 200]
+(50/50 1 pot) vs (atk only no pot): [0, 200]
+
+Onix vs Squirtle
+(atk only no pot) vs (50/50 1 pot): [0, 200]
+(50/50 1 pot) vs (atk only no pot): [0, 200]
+
+Krabby vs Pikachu
+(atk only no pot) vs (50/50 1 pot): [0, 200]
+(50/50 1 pot) vs (atk only no pot): [0, 200]
+
+Krabby vs voltorb
+(atk only no pot) vs (50/50 1 pot): [0, 200]
+(50/50 1 pot) vs (atk only no pot): [140, 60]
+
+Krabby vs Charmander
+(atk only no pot) vs (50/50 1 pot): [200, 0]
+(50/50 1 pot) vs (atk only no pot): [200, 0]
+
+Krabby vs Magmar
+(atk only no pot) vs (50/50 1 pot): [200, 0]
+(50/50 1 pot) vs (atk only no pot): [200, 0]
+
+Krabby vs Bulbasaur
+(atk only no pot) vs (50/50 1 pot): [0, 200]
+(50/50 1 pot) vs (atk only no pot): [86, 114]
+
+Krabby vs Oddish
+(atk only no pot) vs (50/50 1 pot): [0, 200]
+(50/50 1 pot) vs (atk only no pot): [28, 172]
+
+Krabby vs Geodude
+(atk only no pot) vs (50/50 1 pot): [200, 0]
+(50/50 1 pot) vs (atk only no pot): [200, 0]
+
+Krabby vs Onix
+(atk only no pot) vs (50/50 1 pot): [200, 0]
+(50/50 1 pot) vs (atk only no pot): [200, 0]
+
+Krabby vs Krabby
+(atk only no pot) vs (50/50 1 pot): [26, 174]
+(50/50 1 pot) vs (atk only no pot): [169, 31]
+
+Krabby vs Squirtle
+(atk only no pot) vs (50/50 1 pot): [0, 189]
+(50/50 1 pot) vs (atk only no pot): [200, 0]
+
+Squirtle vs Pikachu
+(atk only no pot) vs (50/50 1 pot): [0, 200]
+(50/50 1 pot) vs (atk only no pot): [0, 200]
+
+Squirtle vs voltorb
+(atk only no pot) vs (50/50 1 pot): [0, 200]
+(50/50 1 pot) vs (atk only no pot): [97, 103]
+
+Squirtle vs Charmander
+(atk only no pot) vs (50/50 1 pot): [200, 0]
+(50/50 1 pot) vs (atk only no pot): [200, 0]
+
+Squirtle vs Magmar
+(atk only no pot) vs (50/50 1 pot): [3, 197]
+(50/50 1 pot) vs (atk only no pot): [200, 0]
+
+Squirtle vs Bulbasaur
+(atk only no pot) vs (50/50 1 pot): [0, 200]
+(50/50 1 pot) vs (atk only no pot): [0, 200]
+
+Squirtle vs Oddish
+(atk only no pot) vs (50/50 1 pot): [0, 200]
+(50/50 1 pot) vs (atk only no pot): [0, 200]
+
+Squirtle vs Geodude
+(atk only no pot) vs (50/50 1 pot): [199, 1]
+(50/50 1 pot) vs (atk only no pot): [200, 0]
+
+Squirtle vs Onix
+(atk only no pot) vs (50/50 1 pot): [198, 0]
+(50/50 1 pot) vs (atk only no pot): [200, 0]
+
+Squirtle vs Krabby
+(atk only no pot) vs (50/50 1 pot): [0, 200]
+(50/50 1 pot) vs (atk only no pot): [188, 12]
+
+Squirtle vs Squirtle
+(atk only no pot) vs (50/50 1 pot): [0, 1]
+(50/50 1 pot) vs (atk only no pot): [200, 0]
+

@@ -1,0 +1,14 @@
+/mnt/c/Users/Wouter/Desktop/VSCode/Projects/pokemon_game/obj/Debug/net9.0/pokemon_game.GeneratedMSBuildEditorConfig.editorconfig
+/mnt/c/Users/Wouter/Desktop/VSCode/Projects/pokemon_game/obj/Debug/net9.0/pokemon_game.AssemblyInfoInputs.cache
+/mnt/c/Users/Wouter/Desktop/VSCode/Projects/pokemon_game/obj/Debug/net9.0/pokemon_game.AssemblyInfo.cs
+/mnt/c/Users/Wouter/Desktop/VSCode/Projects/pokemon_game/obj/Debug/net9.0/pokemon_game.csproj.CoreCompileInputs.cache
+/mnt/c/Users/Wouter/Desktop/VSCode/Projects/pokemon_game/bin/Debug/net9.0/pokemon_game
+/mnt/c/Users/Wouter/Desktop/VSCode/Projects/pokemon_game/bin/Debug/net9.0/pokemon_game.deps.json
+/mnt/c/Users/Wouter/Desktop/VSCode/Projects/pokemon_game/bin/Debug/net9.0/pokemon_game.runtimeconfig.json
+/mnt/c/Users/Wouter/Desktop/VSCode/Projects/pokemon_game/bin/Debug/net9.0/pokemon_game.dll
+/mnt/c/Users/Wouter/Desktop/VSCode/Projects/pokemon_game/bin/Debug/net9.0/pokemon_game.pdb
+/mnt/c/Users/Wouter/Desktop/VSCode/Projects/pokemon_game/obj/Debug/net9.0/pokemon_game.dll
+/mnt/c/Users/Wouter/Desktop/VSCode/Projects/pokemon_game/obj/Debug/net9.0/refint/pokemon_game.dll
+/mnt/c/Users/Wouter/Desktop/VSCode/Projects/pokemon_game/obj/Debug/net9.0/pokemon_game.pdb
+/mnt/c/Users/Wouter/Desktop/VSCode/Projects/pokemon_game/obj/Debug/net9.0/pokemon_game.genruntimeconfig.cache
+/mnt/c/Users/Wouter/Desktop/VSCode/Projects/pokemon_game/obj/Debug/net9.0/ref/pokemon_game.dll
